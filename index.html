@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>ManuService - Ordens de Serviço</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>ManuService - Registro de Ordens de Serviço</h1>
+
+  <div id="formulario">
+    <label for="nomeCliente">Nome do cliente</label>
+    <input type="text" id="nomeCliente" placeholder="Ex: João da Silva">
+
+    <label for="equipamento">Equipamento</label>
+    <input type="text" id="equipamento" placeholder="Ex: Conserto de impressora">
+
+    <label for="valorBruto">Valor bruto do serviço (R$)</label>
+    <input type="number" id="valorBruto" placeholder="Ex: 250">
+
+    <label for="formaPagamento">Forma de pagamento</label>
+    <select id="formaPagamento">
+      <option value="avista">À vista (10% de desconto)</option>
+      <option value="prazo">A prazo (sem desconto)</option>
+    </select>
+
+    <button onclick="criarOrdem()">Registrar Ordem de Serviço</button>
+  </div>
+
+
+  <div id="areaCards"></div>
+
+ <script src="script.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+
+  h1 {
+    text-align: center;
+    color: #2b4b6f;
+  }
+
+ 
+  #formulario {
+    background-color: #fff;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+
+  #formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  #formulario input,
+  #formulario select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  #formulario button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: #2b4b6f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  #formulario button:hover {
+    background-color: #1e3650;
+  }
+
+  
+  #areaCards {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    background-color: #fff;
+    border-left: 6px solid #2b4b6f;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+
+  .card h3 {
+    margin-top: 0;
+    color: #2b4b6f;
+  }
+
+  .card p {
+    margin: 4px 0;
+  }
+
+  .card .valor-final {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1a7a1a;
+  }
+
+  .card .desconto {
+    color: #c0392b;
+    font-size: 14px;
+  }
